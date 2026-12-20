@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Affirmations</string>
+    <string name="affirmation1">I am capable of learning something new every day.</string>
+    <string name="affirmation2">Small steady steps beat waiting for perfection.</string>
+    <string name="affirmation3">I finish what I start with calm focus.</string>
+    <string name="affirmation4">Every bug I fix makes me a stronger developer.</string>
+    <string name="affirmation5">Rest is part of progress.</string>
+    <string name="affirmation6">My effort today builds tomorrow’s confidence.</string>
+</resources>
